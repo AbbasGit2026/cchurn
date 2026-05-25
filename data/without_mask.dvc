@@ -1,6 +1,6 @@
 outs:
-- md5: 6b3b18cfba0f7a5e13e63b6066ae2bc3.dir
-  size: 231060
-  nfiles: 8
+- md5: 489bbeba84356fbb7593f7e0e3aaae14.dir
+  size: 200675
+  nfiles: 6
   hash: md5
   path: without_mask
