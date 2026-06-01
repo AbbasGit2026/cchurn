@@ -54,6 +54,8 @@ services:
       - PYTHONUNBUFFERED=1
       - AWS_ACCESS_KEY_ID=minioadmin
       - AWS_SECRET_ACCESS_KEY=minioadmin123
+    command:
+      - dvc repro
     networks:
       - dvc-network
 
