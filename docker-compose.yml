@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   minio:
-    image: minio/minio:latest
+    image: docker.arvancloud.ir/minio/minio:latest
     container_name: minio-storage
     ports:
       - "9000:9000" 
