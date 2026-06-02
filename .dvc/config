@@ -2,3 +2,6 @@
     remote = minio
 ['remote "minio"']
     url = S3://dvc-storage
+    endpointurl = http://localhost:9000
+    access_key_id = minioadmin
+    secret_access_key = minioadmin123
